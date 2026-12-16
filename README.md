@@ -15,17 +15,10 @@ This project analyzes historical sales data to uncover key business insights, re
 - **Data Visualization:** Bar Charts, Line Charts, Combo Charts, KPI Cards
 - **Interactivity:** Dynamic Slicers & Timelines
 
-## 💡 Key Insights & Findings
-- **[Insight 1]:** *e.g., Q4 generated the highest revenue, contributing 35% of total annual sales.*
-- **[Insight 2]:** *e.g., Technology was the most profitable category, while Furniture had the lowest profit margin.*
-- **[Insight 3]:** *e.g., The West region outperformed other regions in overall order volume.*
-
 ## 🖼️ Dashboard Preview
-*(Yahan apne dashboard ka screenshot upload karke uska link lagayein)*
-![Sales Dashboard Preview](dashboard_screenshot.png)
+![image alt](https://github.com/ChanderShekhar-DataAnalytics/Excel-sales_dataAnalytcis/blob/95934a8223c8dd734d15270311d921ff7efdd829/image/Excel-sales-dashboard.png)
 
 ## 📂 Files in this Repository
-- `Sales_Analysis_Dashboard.xlsx` – Main Excel workbook containing raw data, pivot tables, and the final dashboard.
-- `Raw_Sales_Data.csv` – Original dataset used for analysis.
-- `dashboard_screenshot.png` – High-resolution preview of the final dashboard.
--
+- `Vrinda Store Data Analysis.xlsx` – Main Excel workbook containing raw data, pivot tables, and the final dashboard.
+- `image/excel-sales-dashboard.png` – High-resolution preview of the final dashboard.
+-  `README.md
